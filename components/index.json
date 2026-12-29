@@ -1,0 +1,313 @@
+[
+  {
+    "name": "workspace-finder",
+    "title": "Shared workspace file finder",
+    "group": "Find and choose",
+    "summary": "A path input with fuzzy matches, highlights, keyboard completion, and direct file or folder opens.",
+    "entry": "Web: [`WorkspacePathFinder`](path-typeahead.tsx). Server: [`WorkspaceSearchPool`](file-search.ts). Wire schemas: [`schema.ts`](schema.ts).",
+    "users": [
+      "editor",
+      "viewer"
+    ],
+    "guide": "shared/workspace-finder/README.md",
+    "interactive": true
+  },
+  {
+    "name": "target-picker",
+    "title": "Target picker",
+    "group": "Find and choose",
+    "summary": "Choose a view target or option in a compact dropdown. The plugin owns access, selection, and fallback.",
+    "entry": "Web: [`TargetPicker`](target-picker.tsx).",
+    "users": [
+      "drawio",
+      "dream",
+      "notify",
+      "portainer",
+      "proxmox",
+      "viewer"
+    ],
+    "guide": "shared/target-picker/README.md",
+    "interactive": true
+  },
+  {
+    "name": "transfer-picker",
+    "title": "Transfer picker",
+    "group": "Find and choose",
+    "summary": "Search two grouped lists and move one or more items between them.",
+    "entry": "Web: [`TransferPicker`](transfer-picker.tsx).",
+    "users": [
+      "gitea",
+      "github",
+      "powertoys"
+    ],
+    "guide": "shared/transfer-picker/README.md",
+    "interactive": true
+  },
+  {
+    "name": "loading-status",
+    "title": "Loading status",
+    "group": "Inspect resources",
+    "summary": "Show an indeterminate wait with a named task, such as loading a report.",
+    "entry": "Web: [`LoadingStatus`](loading-status.tsx).",
+    "users": [
+      "drawio",
+      "dream",
+      "editor",
+      "gitea",
+      "goals",
+      "hydra",
+      "notify",
+      "office",
+      "plan",
+      "portainer",
+      "powertoys",
+      "proxmox",
+      "scheduler",
+      "subscriptions",
+      "telemetry",
+      "usage",
+      "viewer",
+      "webterm"
+    ],
+    "guide": "shared/loading-status/README.md",
+    "interactive": false
+  },
+  {
+    "name": "metric-grid",
+    "title": "Metric grid",
+    "group": "Inspect resources",
+    "summary": "Present labelled dashboard readings and optional detail in a responsive definition list.",
+    "entry": "Web: [`MetricGrid` and `MetricCell`](metric-grid.tsx).",
+    "users": [
+      "portainer",
+      "proxmox"
+    ],
+    "guide": "shared/metric-grid/README.md",
+    "interactive": false
+  },
+  {
+    "name": "outbound-http",
+    "title": "Outbound HTTP",
+    "group": "Inspect resources",
+    "summary": "Pin the destination of a draft probe and bound the results of a raw request batch.",
+    "entry": "Server: [`prepareDraftPin`](draft.server.ts), [`sendNodeHttp`](transport.server.ts), [`runOutboundBatch`](batch.server.ts).",
+    "users": [
+      "portainer",
+      "proxmox"
+    ],
+    "guide": "shared/outbound-http/README.md",
+    "interactive": false
+  },
+  {
+    "name": "pane-read-cache",
+    "title": "Pane read cache",
+    "group": "Inspect resources",
+    "summary": "Share matching reads between instances of a data pane.",
+    "entry": "Web: [`PaneReadCache`](cache.ts).",
+    "users": [
+      "dream",
+      "notify",
+      "portainer",
+      "powertoys",
+      "proxmox",
+      "scheduler",
+      "subscriptions",
+      "usage"
+    ],
+    "guide": "shared/pane-read-cache/README.md",
+    "interactive": false
+  },
+  {
+    "name": "resource-dashboard",
+    "title": "Resource dashboard",
+    "group": "Inspect resources",
+    "summary": "Search, page and collapse resource cards, share a single reference, show freshness and schedule refreshes.",
+    "entry": "Web: [`DashboardAction`](dashboard-action.tsx), [`ResourceSection` and `ResourceCard`](resource-section.tsx), [`Freshness`](freshness.tsx), [`RefreshMinutesField`](refresh-field.tsx), [`useDashboardRefresh`](refresh.web.ts), [`useDashboardSend`](resource-send.tsx). Pure: [`refreshInterval`](refresh.ts), [byte readings](byte-readings.ts).",
+    "users": [
+      "hydra",
+      "portainer",
+      "proxmox"
+    ],
+    "guide": "shared/resource-dashboard/README.md",
+    "interactive": true
+  },
+  {
+    "name": "saved-connection",
+    "title": "Saved connection guard",
+    "group": "Inspect resources",
+    "summary": "Keep a saved connection’s requests and results tied to its current settings.",
+    "entry": "Server: [`createSavedConnectionGate`](guard.server.ts).",
+    "users": [
+      "portainer",
+      "proxmox"
+    ],
+    "guide": "shared/saved-connection/README.md",
+    "interactive": false
+  },
+  {
+    "name": "sparkline",
+    "title": "Sparkline",
+    "group": "Inspect resources",
+    "summary": "Draw compact histories with gaps and a fixed or dynamic scale.",
+    "entry": "Pure: [`sparklinePath`](path.ts). Web: [`Sparkline`](sparkline.tsx), [`SparklineInspector`](inspector.tsx).",
+    "users": [
+      "gitea",
+      "github",
+      "hydra",
+      "powertoys",
+      "proxmox"
+    ],
+    "guide": "shared/sparkline/README.md",
+    "interactive": true
+  },
+  {
+    "name": "system-map",
+    "title": "System Map",
+    "group": "Inspect resources",
+    "summary": "Trace connections between services. Select a node to see its neighbours or follow a named path.",
+    "entry": "Web: [`SystemMap`](system-map.tsx). Pure SVG: [`renderSystemMapSvg`](svg.ts). Layout: [`layoutSystemMap`](layout.ts). Schemas: [`schema.ts`](schema.ts).",
+    "users": [
+      "systemmap"
+    ],
+    "guide": "shared/system-map/README.md",
+    "interactive": false
+  },
+  {
+    "name": "compact-markdown",
+    "title": "Compact Markdown",
+    "group": "Edit and share",
+    "summary": "Read-only Markdown excerpts and log records in narrow panes, with compact headings, image links, and copy support.",
+    "entry": "Web: [`CompactMarkdown`](compact-markdown.tsx).",
+    "users": [
+      "dream",
+      "gitea",
+      "notify"
+    ],
+    "guide": "shared/compact-markdown/README.md",
+    "interactive": false
+  },
+  {
+    "name": "markdown-source",
+    "title": "Markdown source",
+    "group": "Edit and share",
+    "summary": "Edit a local draft with undo, save shortcuts and Markdown syntax colours.",
+    "entry": "Web: [`CodeMirrorSource`](code-mirror-source.tsx), [`markdownSource`](markdown-source.ts).",
+    "users": [
+      "editor",
+      "plan"
+    ],
+    "guide": "shared/markdown-source/README.md",
+    "interactive": false
+  },
+  {
+    "name": "presence-cursor",
+    "title": "Presence cursor",
+    "group": "Edit and share",
+    "summary": "Show where a person or agent is pointing. The pointer follows a curved path and slows down as it reaches the target.",
+    "entry": "Web: [`PresenceCursor`](presence-cursor.tsx). Motion & walk helpers: [`motion.ts`](motion.ts).",
+    "users": [
+      "systemmap"
+    ],
+    "guide": "shared/presence-cursor/README.md",
+    "interactive": true
+  },
+  {
+    "name": "send-to-agent",
+    "title": "Send to Agent",
+    "group": "Edit and share",
+    "summary": "Review a bounded pane snapshot and optional note before sending to the agent or posting to main chat.",
+    "entry": "Web: [`SendToAgent` and `usePaneSend`](send-to-agent.tsx). Catalogue: [`sendLabels`](messages.ts). Tests: [`sendStandIn`](test/stand-in.ts).",
+    "users": [
+      "drawio",
+      "dream",
+      "editor",
+      "gitea",
+      "github",
+      "goals",
+      "notify",
+      "office",
+      "portainer",
+      "powertoys",
+      "proxmox",
+      "sample",
+      "scheduler",
+      "subscriptions",
+      "usage",
+      "viewer",
+      "webterm"
+    ],
+    "guide": "shared/send-to-agent/README.md",
+    "interactive": true
+  },
+  {
+    "name": "write-target",
+    "title": "Worker write target",
+    "group": "Edit and share",
+    "summary": "Check where a worker file write will land before creating its parent folders.",
+    "entry": "Worker: [`resolveWriteTarget`](worker.ts).",
+    "users": [
+      "drawio",
+      "images",
+      "office"
+    ],
+    "guide": "shared/write-target/README.md",
+    "interactive": false
+  },
+  {
+    "name": "dom-observer",
+    "title": "DOM change filter",
+    "group": "Manage panes",
+    "summary": "Check added and removed subtrees before rescanning the page.",
+    "entry": "Web: [`changesSubtree`](changes.ts).",
+    "users": [
+      "powertoys",
+      "subscriptions"
+    ],
+    "guide": "shared/dom-observer/README.md",
+    "interactive": true
+  },
+  {
+    "name": "pane-close",
+    "title": "Pane close matching",
+    "group": "Manage panes",
+    "summary": "Match closable side tabs or a local Thing in one area and spare unsaved files.",
+    "entry": "[`closableSidePaneIds` and `closableThingPaneId`](pane-close.ts), [local Thing hook](use-session-thing-tab.ts), [draft protection](protection.ts). Contract: [`thingCloseContract`](thing-close.ts). Worker: [`thingCloseWorker`](thing-close.worker.ts).",
+    "users": [
+      "drawio",
+      "dream",
+      "editor",
+      "gitea",
+      "github",
+      "goals",
+      "hydra",
+      "notify",
+      "office",
+      "plan",
+      "portainer",
+      "powertoys",
+      "proxmox",
+      "sample",
+      "scheduler",
+      "subscriptions",
+      "systemmap",
+      "usage",
+      "viewer",
+      "webterm"
+    ],
+    "guide": "shared/pane-close/README.md",
+    "interactive": true
+  },
+  {
+    "name": "rail-slot",
+    "title": "Rail slots",
+    "group": "Manage panes",
+    "summary": "Mount ordered, independently owned slots above the Coding rail footer.",
+    "entry": "Web: [`useRailSlots`](rail-slot.ts).",
+    "users": [
+      "powertoys",
+      "subscriptions"
+    ],
+    "guide": "shared/rail-slot/README.md",
+    "interactive": true
+  }
+]
